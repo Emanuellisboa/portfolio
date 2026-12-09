@@ -1,6 +1,6 @@
 <h1 align="center">Olá, eu sou Emanuel Mota 👋</h1>
 
-<h3 align="center">Analista de Infraestrutura · São Paulo, SP · Em transição para Front-end</h3>
+<h3 align="center">Analista de Infraestrutura · São Paulo, SP</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/emanuel-lisboa01" target="_blank">
